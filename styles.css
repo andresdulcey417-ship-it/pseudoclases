@@ -1,0 +1,43 @@
+.btn-hover {
+  background-color: rgb(168, 15, 46);
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-hover:hover {
+  background-color: rgb(40, 200, 85);
+}
+
+.primer-letra::first-letter {
+  font-size: 2rem;
+  color: rgb(49, 192, 104);
+  font-weight: bold;
+}
+
+.decorado::before {
+  content: " ";
+  color: rgb(75, 166, 215);
+}
+
+.input-foco {
+  padding: 8px;
+  border: 2px solid gray;
+}
+
+.input-foco:focus {
+  border-color: green;
+  outline: none;
+}
+
+.lista li:first-child {
+  font-weight: bold;
+  color: rgb(39, 169, 209);
+}
+
+h1::before {
+  content: "🎮​"
+}
+h1::after{
+  content: "👑";
+}
